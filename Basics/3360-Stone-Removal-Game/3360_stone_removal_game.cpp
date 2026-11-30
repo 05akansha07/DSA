@@ -29,13 +29,13 @@ int main() {
     Solution solver;
 
     // Test Case 1: n = 12 -> Expected: 1 (true)
-    cout << "Test 1: " << solver.canAliceWin(12) << " | Expected: 1\n";
+    cout << "Test 1: " << solver.canAliceWin(12) << endl;
 
     // Test Case 2: n = 1 -> Expected: 0 (false)
-    cout << "Test 2: " << solver.canAliceWin(1) << " | Expected: 0\n";
+    cout << "Test 2: " << solver.canAliceWin(1) << endl;
 
     // Test Case 3: n = 19 (10 + 9) -> Alice takes 10 (9 left), Bob takes 9 (0 left), Alice needs 8 -> Expected: 0 (false)
-    cout << "Test 3: " << solver.canAliceWin(19) << " | Expected: 0\n";
+    cout << "Test 3: " << solver.canAliceWin(19) << endl;
 
     return 0;
 }
